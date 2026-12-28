@@ -1,0 +1,7 @@
+# 절대 커밋 금지: 자격 증명 / 키
+*.pem
+*.csv
+.aws/
+credentials
+codyssey-ids.txt
+.DS_Store
